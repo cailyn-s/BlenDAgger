@@ -9,7 +9,7 @@
 <h3 align="center">
   <a href="https://arxiv.org/abs/2609.37599">[Paper]</a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  [Website (coming soon)]
+  <a href="https://blendagger.github.io">[Website]</a>
 </h3>
 
 ---
